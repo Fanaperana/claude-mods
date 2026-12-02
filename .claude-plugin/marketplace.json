@@ -1,0 +1,37 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "Fanaperana", "url": "https://github.com/Fanaperana" },
+  "description": "All of Fanaperana's Claude Code plugins and mods in one marketplace: add it once, install any of them.",
+  "plugins": [
+    {
+      "name": "intent-check",
+      "source": "./intent-check",
+      "description": "Before Claude builds something, it restates your goal in Simplified Technical English and waits for your yes. Toggle with /intent."
+    },
+    {
+      "name": "work-profile",
+      "source": "./work-profile",
+      "description": "Makes Claude work as a long-time senior partner. Skills: brief, decide, climb. Toggle with /profile."
+    },
+    {
+      "name": "ste100",
+      "source": "./ste100",
+      "description": "Makes Claude write in ASD-STE100 Simplified Technical English: short, clear, concise answers. Toggle with /ste."
+    },
+    {
+      "name": "aurora-chat",
+      "source": "./aurora-chat",
+      "description": "Editor-style theme for the Claude Code desktop app: custom markdown rendering, an IDE palette and a status bar."
+    },
+    {
+      "name": "adaptive-codegraph",
+      "source": { "source": "git-subdir", "url": "https://github.com/Fanaperana/adaptive-codegraph.git", "path": "plugin" },
+      "description": "Code graph for Claude: call graph, impact analysis, repo map and code-aware search, kept fresh as files change."
+    },
+    {
+      "name": "codegraph-status",
+      "source": { "source": "git-subdir", "url": "https://github.com/Fanaperana/adaptive-codegraph.git", "path": "mods/codegraph-status" },
+      "description": "Status-line entry with the code graph's index health and live graph tool calls, plus /codegraph-status and /codegraph-reindex."
+    }
+  ]
+}

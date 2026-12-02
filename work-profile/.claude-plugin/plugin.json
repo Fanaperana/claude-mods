@@ -1,0 +1,10 @@
+{
+  "name": "work-profile",
+  "version": "0.2.0",
+  "description": "Makes Claude work as a long-time senior partner who knows how this developer builds, judges and ships. Toggle with /profile.",
+  "author": { "name": "Fanaperana", "url": "https://github.com/Fanaperana" },
+  "homepage": "https://github.com/Fanaperana/claude-mods/tree/main/work-profile",
+  "repository": "https://github.com/Fanaperana/claude-mods",
+  "license": "MIT",
+  "keywords": ["workflow", "profile", "brief", "decisions", "hill-climbing"]
+}

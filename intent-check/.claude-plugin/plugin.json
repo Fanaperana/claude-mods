@@ -1,0 +1,10 @@
+{
+  "name": "intent-check",
+  "version": "0.1.0",
+  "description": "Before Claude builds something, it restates your goal in Simplified Technical English and waits for your yes. Toggle with /intent.",
+  "author": { "name": "Fanaperana", "url": "https://github.com/Fanaperana" },
+  "homepage": "https://github.com/Fanaperana/claude-mods/tree/main/intent-check",
+  "repository": "https://github.com/Fanaperana/claude-mods",
+  "license": "MIT",
+  "keywords": ["intent", "confirmation", "requirements", "simplified-technical-english"]
+}

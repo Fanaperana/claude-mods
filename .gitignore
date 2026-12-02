@@ -1,0 +1,8 @@
+# Types the Claude Code CLI generates for each mod
+**/.claude-plugin/types/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*~
+*.swp
