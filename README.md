@@ -67,8 +67,8 @@ In the Claude desktop app, where `/plugin` does not run: click **+** next to the
 | 🧭 | [**work-profile**](#-work-profile) | Makes Claude a senior partner who already knows how you work | `/profile` |
 | ✂️ | [**ste100**](#%EF%B8%8F-ste100) | Short, clear answers in Simplified Technical English | `/ste` |
 | 🌌 | [**aurora-chat**](#-aurora-chat) | An editor-style theme for the desktop app | `/statusbar` |
-| 🧬 | [**adaptive-codegraph**](#-adaptive-codegraph--codegraph-status) | A live code graph: callers, impact, repo map, code-aware search | `/impact` `/codemap` `/explain` |
-| 📡 | [**codegraph-status**](#-adaptive-codegraph--codegraph-status) | Shows the code graph's health and live tool calls | `/codegraph-status` |
+| 🧬 | [**adaptive-codegraph**](#-adaptive-codegraph---codegraph-status) | A live code graph: callers, impact, repo map, code-aware search | `/impact` `/codemap` `/explain` |
+| 📡 | [**codegraph-status**](#-adaptive-codegraph---codegraph-status) | Shows the code graph's health and live tool calls | `/codegraph-status` |
 | 🦀 | [**rust-analyzer-lsp**](#-from-the-official-marketplace) | Rust language server for code intelligence | — |
 | 🌐 | [**hostinger**](#-from-the-official-marketplace) | Deploy and manage Hostinger sites, domains, email and VPS | — |
 
