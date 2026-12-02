@@ -19,7 +19,7 @@ irm https://raw.githubusercontent.com/Fanaperana/claude-mods/main/setup/install.
 curl -fsSL https://raw.githubusercontent.com/Fanaperana/claude-mods/main/setup/install.sh | bash
 ```
 
-Then restart Claude Code. The script installs 8 plugins at user scope, so they load in every session. On a fresh config it took 23 s (PowerShell) and 12 s (bash, 7 plugins) on Windows 11.
+Then restart Claude Code. The script installs 8 plugins at user scope, so they load in every session. On a fresh config on Windows 11, the one-liners above took 13 s (PowerShell) and 12 s (bash, under Git Bash).
 
 To leave some out, or to skip the official plugins:
 
@@ -125,7 +125,7 @@ claude plugin test aurora-chat
 
 13 tests in total: each mod adds its prompt section or drawing on every surface, stays out of headless `claude -p` runs, and obeys its on/off command. aurora-chat's tests check that the desktop app accepts every drawing.
 
-The setup scripts were tested against a fresh `CLAUDE_CONFIG_DIR`: all plugins installed, and a second run exited 0.
+The setup one-liners were tested from GitHub against a fresh `CLAUDE_CONFIG_DIR`: all 8 plugins installed, and a second run updated them and exited 0.
 
 ## Known limits
 
