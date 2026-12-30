@@ -30,7 +30,7 @@ If the user already saw a rundown in this conversation, `deep`, `map` and `save`
 
 1. Write in ASD-STE100 Simplified Technical English. Short active sentences. One idea per sentence. Use bullets, not paragraphs.
 2. Lead with ONE real action, traced end to end, BEFORE any big list. Open with one line that says what the project is and what the action does.
-3. Every factual claim cites a location as a markdown link, like `[src/main.rs:42](src/main.rs#L42)`, or carries the label `not found`. A claim with no checked location is not allowed.
+3. Every factual claim cites a location as a markdown link, like `[src/main.rs:42](src/main.rs:42)`, or carries the label `not found`. A claim with no checked location is not allowed. Write the href as the path and line, `path:line` (for example `src/main.rs:42`). Do not use a `#L42` anchor; the desktop app makes the link clickable only in the `path:line` form.
 4. Explain each term the user may not know, once, in plain words. Use this pattern for a teaching bullet:
    - **term**: what it is -> what it does here -> what you get.
 5. Highlight prefilled data every time it exists: seeders, default configs, `.env` variables, hardcoded initial state, default timeouts, sample rows. Put it in a small table (see below). Explain what each default does.
@@ -59,7 +59,7 @@ Put every default and seed value in this table. One row per value.
 
 | Value | Effect | Edit here (file:line) |
 |---|---|---|
-| session timeout 15 min | signs the user out after 15 min idle | [src/config.ts:12](src/config.ts#L12) |
+| session timeout 15 min | signs the user out after 15 min idle | [src/config.ts:12](src/config.ts:12) |
 
 Explain in one line under the table what the user changes if they edit these values.
 
