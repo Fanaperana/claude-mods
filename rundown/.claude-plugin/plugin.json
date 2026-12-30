@@ -1,0 +1,10 @@
+{
+  "name": "rundown",
+  "version": "0.1.0",
+  "description": "Teaches you how any one of your projects works, outside in: one real action traced end to end, every claim cited file:line, and the file to edit. Run /rundown:rundown.",
+  "author": { "name": "Fanaperana", "url": "https://github.com/Fanaperana" },
+  "homepage": "https://github.com/Fanaperana/claude-mods/tree/main/rundown",
+  "repository": "https://github.com/Fanaperana/claude-mods",
+  "license": "MIT",
+  "keywords": ["onboarding", "walkthrough", "mental-model", "code-tour", "simplified-technical-english"]
+}

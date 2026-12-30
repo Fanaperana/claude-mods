@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code marketplace](https://img.shields.io/badge/Claude%20Code-marketplace-d97757.svg)](https://code.claude.com/docs/en/plugin-marketplaces)
-[![Plugins](https://img.shields.io/badge/plugins-8-8a63d2.svg)](#-the-plugins)
+[![Plugins](https://img.shields.io/badge/plugins-9-8a63d2.svg)](#-the-plugins)
 [![Tests](https://img.shields.io/badge/tests-13%20passing-2ea44f.svg)](#-tests)
 
 [Quick start](#-quick-start) · [The plugins](#-the-plugins) · [How it works](#%EF%B8%8F-how-it-works) · [Add a plugin](#-add-a-plugin)
@@ -66,6 +66,7 @@ In the Claude desktop app, where `/plugin` does not run: click **+** next to the
 | 🎯 | [**intent-check**](#-intent-check) | Restates what you want before it builds anything, and waits for your yes | `/intent` |
 | 🧭 | [**work-profile**](#-work-profile) | Makes Claude a senior partner who already knows how you work | `/profile` |
 | ✂️ | [**ste100**](#%EF%B8%8F-ste100) | Short, clear answers in Simplified Technical English | `/ste` |
+| 🗺️ | [**rundown**](#%EF%B8%8F-rundown) | Teaches you how any one project works, outside in, and names the file to edit | `/rundown:rundown` |
 | 🌌 | [**aurora-chat**](#-aurora-chat) | An editor-style theme for the desktop app | `/statusbar` |
 | 🧬 | [**adaptive-codegraph**](#-adaptive-codegraph---codegraph-status) | A live code graph: callers, impact, repo map, code-aware search | `/impact` `/codemap` `/explain` |
 | 📡 | [**codegraph-status**](#-adaptive-codegraph---codegraph-status) | Shows the code graph's health and live tool calls | `/codegraph-status` |
@@ -114,6 +115,20 @@ Claude's prose in ASD-STE100 Simplified Technical English: the answer first, sho
 > **With:** The app loads the config file before it sets the environment variables. Thus, the values are empty. To fix this, call `loadEnv()` before `loadConfig()`.
 
 → [details](ste100)
+
+### 🗺️ rundown
+
+You build many projects and forget how each one works. Run `rundown` on one and get a correct mental model, not a wall of files. It traces **one real action end to end** before any list, cites every claim as a `file:line` link, puts all the defaults and seed values in a table, and ends by naming the single file to edit. It adapts the trace to the stack (Tauri `invoke`, HTTP route, CLI parser, IPC) and skips any stage the project does not have.
+
+| Command | Walks you through |
+|---|---|
+| `/rundown:rundown` | the project's main action (the short page) |
+| `/rundown:rundown copy a password` | the action or question you name |
+| `/rundown:rundown deep` | the short page plus **Do it / Keep** deep dives, each backed by a checked `file:line` |
+| `/rundown:rundown map` | a table of every screen and entry point, and the file to edit for each |
+| `/rundown:rundown save` | `docs/RUNDOWN.md`, stamped with the git commit so a later run refreshes only what changed |
+
+Written in Simplified Technical English, with no block quotes. → [details](rundown)
 
 ### 🌌 aurora-chat
 
@@ -195,6 +210,7 @@ claude-mods/
 ├── intent-check/          # each plugin: .claude-plugin/plugin.json, hooks/, skills/, README.md
 ├── work-profile/
 ├── ste100/
+├── rundown/               # skill-only plugin: .claude-plugin/plugin.json, skills/, README.md
 ├── aurora-chat/
 ├── LICENSE
 └── README.md

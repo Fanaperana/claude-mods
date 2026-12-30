@@ -19,6 +19,11 @@
       "description": "Makes Claude write in ASD-STE100 Simplified Technical English: short, clear, concise answers. Toggle with /ste."
     },
     {
+      "name": "rundown",
+      "source": "./rundown",
+      "description": "Teaches you how any one of your projects works, outside in: one real action traced end to end, every claim cited file:line, and the file to edit. Run /rundown:rundown."
+    },
+    {
       "name": "aurora-chat",
       "source": "./aurora-chat",
       "description": "Editor-style theme for the Claude Code desktop app: custom markdown rendering, an IDE palette and a status bar."
